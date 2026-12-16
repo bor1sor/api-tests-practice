@@ -1,7 +1,5 @@
 package ru.sber.qa;
 
-import io.restassured.RestAssured;
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -11,12 +9,7 @@ import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.notNullValue;
 
-public class FirstApiTest {
-
-    @BeforeEach
-    void setUp() {
-        RestAssured.baseURI = "https://jsonplaceholder.typicode.com";
-    }
+public class FirstApiTest extends BaseTest {
 
     @Test
     @DisplayName("Проверка получения данных пользователя по ID")
